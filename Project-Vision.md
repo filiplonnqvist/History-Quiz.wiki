@@ -1,5 +1,3 @@
-## History Quiz
-
 **Name:** Filip Lönnqvist  
 **Project Name:** History Quiz  
 **Technologies:** JavaScript, Web Components, random-historical-facts (NPM module), Jest
