@@ -1,5 +1,3 @@
-# Test Report
-
 ## Automated Tests
 
 Unit tests for the `QuizDataManager` class have been implemented using Jest. These tests verify that the data service correctly loads historical facts and periods from the NPM module.
