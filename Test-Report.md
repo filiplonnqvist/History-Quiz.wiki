@@ -26,4 +26,4 @@ The following test cases cover the functional requirements defined in the projec
 **Passed:** 6  
 **Failed:** 0  
 
-All functional requirements (FR1-FR4) and non-functional requirements (NFR1-NFR2) have been validated through manual testing. The application performs as expected across all test scenarios.
+All requirements (R1-R4) have been validated through manual testing. The application performs as expected across all test scenarios.
