@@ -35,14 +35,14 @@ The application targets anyone interested in testing their historical knowledge 
 
 ### Requirements
 
-**FR1: Start Quiz**  
+**R1: Start Quiz**  
 The user can initiate a new quiz session consisting of 10 randomly selected questions.
 
-**FR2: Answer Questions**  
+**R2: Answer Questions**  
 For each displayed historical fact, the user selects the corresponding time period from the available options.
 
-**FR3: View Results**  
+**R3: View Results**  
 Upon completing all 10 questions, the user is shown their final score.
 
-**FR4: Restart Quiz**  
+**R4: Restart Quiz**  
 The user can restart the quiz and receive a new set of random questions.
