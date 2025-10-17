@@ -24,8 +24,4 @@ The following test cases cover the functional requirements defined in the projec
 
 ## Test Summary
 
-**Total Manual Tests:** 6
-**Passed:** 6  
-**Failed:** 0  
-
 The application performs as expected across all test scenarios.
