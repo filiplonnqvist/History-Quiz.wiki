@@ -1,4 +1,5 @@
 ## Automated Tests
+![tests](https://img.shields.io/badge/tests-6%20passing-brightgreen)
 
 Unit tests for the `QuizDataManager` class have been implemented using Jest. These tests verify that the data service correctly loads historical facts and periods from the NPM module.
 
@@ -7,6 +8,7 @@ Unit tests for the `QuizDataManager` class have been implemented using Jest. The
 ---
 
 ## Manual Test Cases
+![tests](https://img.shields.io/badge/tests-6%20passing-brightgreen)
 
 The following test cases cover the functional requirements defined in the project vision. All tests were executed manually through the web interface.
 
@@ -26,4 +28,4 @@ The following test cases cover the functional requirements defined in the projec
 **Passed:** 6  
 **Failed:** 0  
 
-All requirements (R1-R4) have been validated through manual testing. The application performs as expected across all test scenarios.
+The application performs as expected across all test scenarios.
