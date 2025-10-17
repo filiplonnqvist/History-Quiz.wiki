@@ -8,7 +8,6 @@ Unit tests for the `QuizDataManager` class have been implemented using Jest. The
 ---
 
 ## Manual Test Cases
-![tests](https://img.shields.io/badge/tests-6%20passing-brightgreen)
 
 The following test cases cover the functional requirements defined in the project vision. All tests were executed manually through the web interface.
 
